@@ -21,7 +21,7 @@
     "@angular/platform-browser-dynamic": "^21.2.27",
     "@angular/router": "^21.2.27",
     "bootstrap": "^5.2.3",
-    "ngx-bootstrap": "^10.3.0",
+    "ngx-bootstrap": "^21.2.2",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.1"
@@ -30,13 +30,33 @@
     "@angular-devkit/build-angular": "^21.2.33",
     "@angular/cli": "~21.2.33",
     "@angular/compiler-cli": "^21.2.27",
-    "@types/jasmine": "~4.3.0",
-    "jasmine-core": "~4.5.0",
-    "karma": "~6.4.0",
-    "karma-chrome-launcher": "~3.1.0",
-    "karma-coverage": "~2.2.0",
-    "karma-jasmine": "~5.1.0",
-    "karma-jasmine-html-reporter": "~2.0.0",
-    "typescript": "~5.9.3"
+    "jsdom": "^31.3.0",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "terser": "^5.51.4",
+    "websocket-driver": "^0.8.3",
+    "sockjs": {
+      "uuid": "^11.1.1"
+    },
+    "@npmcli/package-json": {
+      "glob": "^14.0.9"
+    },
+    "tar": "^8.0.2",
+    "beasties": {
+      "css-what": "^8.1.0"
+    },
+    "cacache": {
+      "glob": "^14.0.9"
+    },
+    "ignore-walk": {
+      "minimatch": "^11.0.8"
+    },
+    "@tufjs/models": {
+      "minimatch": "^11.0.8"
+    },
+    "semver": "^7.8.6",
+    "http-proxy-middleware": "^3.0.11"
   }
 }
