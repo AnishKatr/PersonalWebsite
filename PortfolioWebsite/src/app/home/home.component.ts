@@ -4,9 +4,10 @@ import { ProjectsService } from '../_services/projects.service';
 import { Project } from '../_models/Project';
 
 @Component({
-  selector: 'app-home',
-  templateUrl: './home.component.html',
-  styleUrls: ['./home.component.css']
+    selector: 'app-home',
+    templateUrl: './home.component.html',
+    styleUrls: ['./home.component.css'],
+    standalone: false
 })
 export class HomeComponent implements OnInit{
 
